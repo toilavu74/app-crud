@@ -1,0 +1,72 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+}
+a{
+  text-decoration: none;
+}
+.main-sidebar ul{
+  margin:0;
+  padding: 0;
+  list-style: none;
+}
+.main-sidebar li a{
+  padding: 10px;
+  border-bottom: 1px solid #cdcdcd;
+  display: block;
+}
+.main-header{
+  background: #cdcdcd;
+  margin-bottom: 40px;
+  padding: 20px 0;
+}
+.main-wrapper{
+  min-height: 80vh;
+}
+.form-group{
+  margin-bottom: 20px;
+}
+.form-group label{
+  margin-bottom: 7px;
+}
+.err{
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.err li{
+  margin-bottom: 7px;
+  color: #cc0000;
+}
+.header .menu{
+  background: #f8f4f4;
+  padding: 20px 0;
+  margin-bottom: 20px;
+}
+.header .menu ul{
+  list-style: none;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.wrapper{
+  min-height: 90vh;
+}
+.img img {
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+.box-product {
+  text-align: center;
+  box-shadow: 0px 1px 3px 0px;
+  padding: 10px 10px;
+  margin-bottom: 20px;
+}
+.box-product a{
+  font-size: 18px;
+}
+.form-s{
+  margin-bottom: 30px;
+}
